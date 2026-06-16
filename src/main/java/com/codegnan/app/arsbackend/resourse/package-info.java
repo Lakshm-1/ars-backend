@@ -1,1 +1,0 @@
-package com.codegnan.app.arsbackend.resourse;
